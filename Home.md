@@ -15,4 +15,4 @@ This page gathers some known implementations supporting AVIF, and provides some 
 - [Windows.Graphics.Imaging](https://docs.microsoft.com/en-us/uwp/api/windows.graphics.imaging). This API supports AVIF when the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v) is installed. (Requires a Windows 10 "19h1" preview release from the [Windows Insider program](https://insider.windows.com/en-us/).) The API is recommended for Windows apps written in C# or JavaScript and also works with C++. An overview of how to use the API is available [here](https://docs.microsoft.com/en-us/windows/uwp/audio-video-camera/imaging), and there is a [complete sample app](https://github.com/Microsoft/Windows-universal-samples/tree/master/Samples/SimpleImaging) on GitHub.
 
 # Example files
-- [Netflix AVIF files] (http://download.opencontent.netflix.com/?prefix=AV1/Chimera/AVIF/)
+- [Netflix AVIF files](http://download.opencontent.netflix.com/?prefix=AV1/Chimera/AVIF/)
