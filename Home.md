@@ -1,1 +1,18 @@
-Welcome to the av1-avif wiki!
+This page gathers some known implementations supporting AVIF, and provides some test files.
+
+# Implementations
+
+## Muxers
+- MP4Box from the [GPAC Project](http://gpac.io) can [create HEIF files](https://gpac.wp.imt.fr/2017/06/09/gpac-support-for-heif/) and in particular AVIF files with Image Items from the Key Frames of an AV1 video stream, with the following command-line: `MP4Box -add-image file.av1:time=0 -ab avif file.avif`.
+
+## Demuxers / Players
+- MP4Box.js is a demuxer for ISOBMFF file with support for AVIF files. You can for example [inspect](https://gpac.github.io/mp4box.js/test/filereader.html) the content of an AVIF file
+- This [player](https://cconcolato.github.io/wasm-av1/) allows you to visualize AVIF files (only one image item at the moment). It is based on the [WASM compilation of Libaom](https://github.com/GoogleChromeLabs/wasm-av1).
+- Windows File Explorer can show AVIF thumbnails, display Exif metadata and preview AVIF images. Requires the Windows 10 "19h1" preview release, which can be obtained from the [Windows Insider program](https://insider.windows.com/en-us/), and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
+
+## Windows 10 programming APIs
+- [Windows Imaging Component (WIC)](https://docs.microsoft.com/en-us/windows/desktop/wic/-wic-about-windows-imaging-codec). This API supports AVIF when the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v) is installed. (Requires a Windows 10 "19h1" preview release from the [Windows Insider program](https://insider.windows.com/en-us/).) The API is recommended for Windows apps written in C++.
+- [Windows.Graphics.Imaging](https://docs.microsoft.com/en-us/uwp/api/windows.graphics.imaging). This API supports AVIF when the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v) is installed. (Requires a Windows 10 "19h1" preview release from the [Windows Insider program](https://insider.windows.com/en-us/).) The API is recommended for Windows apps written in C# or JavaScript and also works with C++. An overview of how to use the API is available [here](https://docs.microsoft.com/en-us/windows/uwp/audio-video-camera/imaging), and there is a [complete sample app](https://github.com/Microsoft/Windows-universal-samples/tree/master/Samples/SimpleImaging) on GitHub.
+
+# Example files
+- [Netflix AVIF files] (http://download.opencontent.netflix.com/?prefix=AV1/Chimera/AVIF/)
