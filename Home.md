@@ -17,3 +17,4 @@ This page gathers some known implementations supporting AVIF, and provides some 
 
 # Example files
 - [Netflix AVIF files](http://download.opencontent.netflix.com/?prefix=AV1/Chimera/AVIF/)
+- [Microsoft AVIF files](https://github.com/AOMediaCodec/av1-avif/tree/master/testFiles/Microsoft)
