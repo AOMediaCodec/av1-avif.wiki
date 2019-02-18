@@ -5,6 +5,7 @@ This page gathers some known implementations supporting AVIF, and provides some 
 ## Muxers
 - MP4Box from the [GPAC Project](http://gpac.io) can [create HEIF files](https://gpac.wp.imt.fr/2017/06/09/gpac-support-for-heif/) and in particular AVIF files with Image Items from the Key Frames of an AV1 video stream, with the following command-line: 
 `MP4Box -add-image file.av1:time=0 -brand avif file.avif`.
+- [Colorist](https://joedrago.github.io/colorist/) allows you to generate synthetic AVIF files (color bars, color gradients, transparency, ...) or to convert existing files, taking into account various HDR parameters (luminance, color profiles ...). It is based on [libavif](https://github.com/joedrago/avif) for the AVIF muxing and on libaom for the encoding.
 
 ## Demuxers / Players
 - MP4Box.js is a demuxer for ISOBMFF file with support for AVIF files. You can for example [inspect](https://gpac.github.io/mp4box.js/test/filereader.html) the content of an AVIF file
@@ -12,6 +13,7 @@ This page gathers some known implementations supporting AVIF, and provides some 
 - Windows File Explorer can show AVIF thumbnails, display Exif metadata and preview AVIF images. Requires the Windows 10 "19h1" preview release, which can be obtained from the [Windows Insider program](https://insider.windows.com/en-us/), and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - MSPaint.exe. The "Paint" app in Windows 10 can display AVIF images. Requires [Windows 10 build 18305](https://insider.windows.com/en-us/) or later, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - WMPlayer.exe. Windows Media Player in Windows 10 can display AVIF images. Requires [Windows 10 build 18317](https://insider.windows.com/en-us/) or later, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
+- [libavif](https://github.com/joedrago/avif) is a lightweight library for processing AVIF images. It is based on libaom and can be used for encoding/decoding AVIF images.
 
 ## Editors
 - Windows File Explorer can edit the "Date Taken", "Copyright" and a few other metadata fields in AVIF files. (To edit these fields, right-click on the file, and then choose "Properties" and "Details".) This requires [Windows 10 build 18305](https://insider.windows.com/en-us/) or later, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
