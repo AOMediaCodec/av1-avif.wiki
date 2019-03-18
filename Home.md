@@ -14,6 +14,8 @@ This page gathers some known implementations supporting AVIF, and provides some 
 - MSPaint.exe. The "Paint" app in Windows 10 can display AVIF images. Requires [Windows 10 build 18305](https://insider.windows.com/en-us/) or later, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - WMPlayer.exe. Windows Media Player in Windows 10 can display AVIF images. Requires [Windows 10 build 18317](https://insider.windows.com/en-us/) or later, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - [libavif](https://github.com/joedrago/avif) is a lightweight library for processing AVIF images. It is based on libaom and can be used for encoding/decoding AVIF images.
+- [avif.js](https://github.com/Kagami/avif.js) polyfill adds support for displaying AVIF in a browser.
+Requires workable AV1 in `<video>` tag.
 
 ## Editors
 - Windows File Explorer can edit the "Date Taken", "Copyright" and a few other metadata fields in AVIF files. (To edit these fields, right-click on the file, and then choose "Properties" and "Details".) This requires [Windows 10 build 18305](https://insider.windows.com/en-us/) or later, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
