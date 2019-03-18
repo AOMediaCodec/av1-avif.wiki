@@ -6,6 +6,7 @@ This page gathers some known implementations supporting AVIF, and provides some 
 - MP4Box from the [GPAC Project](http://gpac.io) can [create HEIF files](https://gpac.wp.imt.fr/2017/06/09/gpac-support-for-heif/) and in particular AVIF files with Image Items from the Key Frames of an AV1 video stream, with the following command-line: 
 `MP4Box -add-image file.av1:time=0 -brand avif file.avif`.
 - [Colorist](https://joedrago.github.io/colorist/) allows you to generate synthetic AVIF files (color bars, color gradients, transparency, ...) or to convert existing files, taking into account various HDR parameters (luminance, color profiles ...). It is based on [libavif](https://github.com/joedrago/avif) for the AVIF muxing and on libaom for the encoding.
+- [go-avif](https://github.com/Kagami/go-avif) is an AVIF encoder for Go using libaom.
 
 ## Demuxers / Players
 - MP4Box.js is a demuxer for ISOBMFF file with support for AVIF files. You can for example [inspect](https://gpac.github.io/mp4box.js/test/filereader.html) the content of an AVIF file
