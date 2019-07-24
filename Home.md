@@ -2,10 +2,13 @@ This page gathers some known implementations supporting AVIF, and provides some 
 
 # Implementations
 
+## Reference software
+AOM maintains a reference implementation for producing and reading AVIF files: [libavif](https://github.com/AOMediaCodec/libavif). It is a lightweight library for processing AVIF images, and includes some sample applications. It is based on libaom and can be used for encoding/decoding AVIF images.
+
 ## Muxers
 - MP4Box from the [GPAC Project](http://gpac.io) can [create HEIF files](https://gpac.wp.imt.fr/2017/06/09/gpac-support-for-heif/) and in particular AVIF files with Image Items from the Key Frames of an AV1 video stream, with the following command-line: 
 `MP4Box -add-image file.av1:time=0 -brand avif file.avif`.
-- [Colorist](https://joedrago.github.io/colorist/) allows you to generate synthetic AVIF files (color bars, color gradients, transparency, ...) or to convert existing files, taking into account various HDR parameters (luminance, color profiles ...). It is based on [libavif](https://github.com/joedrago/avif) for the AVIF muxing and on libaom for the encoding.
+- [Colorist](https://joedrago.github.io/colorist/) allows you to generate synthetic AVIF files (color bars, color gradients, transparency, ...) or to convert existing files, taking into account various HDR parameters (luminance, color profiles ...). It is based on [libavif](https://github.com/AOMediaCodec/libavif) for the AVIF muxing and on libaom for the encoding.
 - [go-avif](https://github.com/Kagami/go-avif) is an AVIF encoder for Go using libaom.
 
 ## Demuxers / Players
@@ -14,7 +17,6 @@ This page gathers some known implementations supporting AVIF, and provides some 
 - Windows File Explorer can show AVIF thumbnails, display Exif metadata and preview AVIF images. Requires the Windows 10 May 2019 Update, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - MSPaint.exe. The "Paint" app in Windows 10 can display AVIF images. Requires the Windows 10 May 2019 Update and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - WMPlayer.exe. Windows Media Player in Windows 10 can display AVIF images. Requires the Windows 10 May 2019 Update and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
-- [libavif](https://github.com/joedrago/avif) is a lightweight library for processing AVIF images. It is based on libaom and can be used for encoding/decoding AVIF images.
 - [avif.js](https://github.com/Kagami/avif.js) polyfill adds support for displaying AVIF in a browser.
 Requires workable AV1 in `<video>` tag.
 
