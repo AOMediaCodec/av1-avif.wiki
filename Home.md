@@ -19,6 +19,7 @@ AOM maintains a reference implementation for producing and reading AVIF files: [
 - WMPlayer.exe. Windows Media Player in Windows 10 can display AVIF images. Requires the Windows 10 May 2019 Update and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - [avif.js](https://github.com/Kagami/avif.js) polyfill adds support for displaying AVIF in a browser.
 Requires workable AV1 in `<video>` tag.
+- [Nightly VLC](https://nightlies.videolan.org/) is able to display both AVIF and AVIS files.
 
 ## Editors
 - Windows File Explorer can edit the "Date Taken", "Copyright" and a few other metadata fields in AVIF files. (To edit these fields, right-click on the file, and then choose "Properties" and "Details".) This requires the Windows 10 May 2019 Update and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
