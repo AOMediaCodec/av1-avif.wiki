@@ -10,6 +10,7 @@ AOM maintains a reference implementation for producing and reading AVIF files: [
 `MP4Box -add-image file.av1:time=0 -brand avif file.avif`.
 - [Colorist](https://joedrago.github.io/colorist/) allows you to generate synthetic AVIF files (color bars, color gradients, transparency, ...) or to convert existing files, taking into account various HDR parameters (luminance, color profiles ...). It is based on [libavif](https://github.com/AOMediaCodec/libavif) for the AVIF muxing and on libaom for the encoding.
 - [go-avif](https://github.com/Kagami/go-avif) is an AVIF encoder for Go using libaom.
+- [cavid](https://github.com/link-u/cavif) avif encoder, using libaom directly.
 
 ## Demuxers / Players
 - MP4Box.js is a demuxer for ISOBMFF file with support for AVIF files. You can for example [inspect](https://gpac.github.io/mp4box.js/test/filereader.html) the content of an AVIF file
@@ -20,6 +21,7 @@ AOM maintains a reference implementation for producing and reading AVIF files: [
 - [avif.js](https://github.com/Kagami/avif.js) polyfill adds support for displaying AVIF in a browser.
 Requires workable AV1 in `<video>` tag.
 - [Nightly VLC](https://nightlies.videolan.org/) is able to display both AVIF and AVIS files.
+- [davif](https://github.com/link-u/davif) avif decoder, using dav1d directly.
 
 ## Editors
 - Windows File Explorer can edit the "Date Taken", "Copyright" and a few other metadata fields in AVIF files. (To edit these fields, right-click on the file, and then choose "Properties" and "Details".) This requires the Windows 10 May 2019 Update and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
@@ -32,3 +34,4 @@ Requires workable AV1 in `<video>` tag.
 # Example files
 - [Netflix AVIF files](http://download.opencontent.netflix.com/?prefix=AV1/Chimera/AVIF/)
 - [Microsoft AVIF files](https://github.com/AOMediaCodec/av1-avif/tree/master/testFiles/Microsoft)
+- [Link-U AVIF files](https://github.com/AOMediaCodec/av1-avif/tree/master/testFiles/Link-U)
