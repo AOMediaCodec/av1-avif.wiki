@@ -10,7 +10,7 @@ AOM maintains a reference implementation for producing and reading AVIF files: [
 `MP4Box -add-image file.av1:time=0 -brand avif file.avif`.
 - [Colorist](https://joedrago.github.io/colorist/) allows you to generate synthetic AVIF files (color bars, color gradients, transparency, ...) or to convert existing files, taking into account various HDR parameters (luminance, color profiles ...). It is based on [libavif](https://github.com/AOMediaCodec/libavif) for the AVIF muxing and on libaom for the encoding.
 - [go-avif](https://github.com/Kagami/go-avif) is an AVIF encoder for Go using libaom.
-- [cavid](https://github.com/link-u/cavif) avif encoder, using libaom directly.
+- [cavif](https://github.com/link-u/cavif) avif encoder, using libaom directly.
 
 ## Demuxers / Players
 - MP4Box.js is a demuxer for ISOBMFF file with support for AVIF files. You can for example [inspect](https://gpac.github.io/mp4box.js/test/filereader.html) the content of an AVIF file
