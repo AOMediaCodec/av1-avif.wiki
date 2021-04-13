@@ -14,6 +14,7 @@ AOM maintains a reference implementation for producing and reading AVIF files: [
 - [libheif](https://github.com/strukturag/libheif) contains a HEIF and AVIF encoder, using libaom or rav1e for AVIF encoding.
 
 ## Demuxers / Players
+- Browser support can be verified at [caniuse.com](https://caniuse.com/?search=avif)
 - MP4Box.js is a demuxer for ISOBMFF file with support for AVIF files. You can for example [inspect](https://gpac.github.io/mp4box.js/test/filereader.html) the content of an AVIF file
 - This [player](https://cconcolato.github.io/wasm-av1/) allows you to visualize AVIF files (only one image item at the moment). It is based on the [WASM compilation of Libaom](https://github.com/GoogleChromeLabs/wasm-av1).
 - Windows File Explorer can show AVIF thumbnails, display Exif metadata and preview AVIF images. Requires the Windows 10 May 2019 Update, and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
@@ -26,6 +27,7 @@ Requires workable AV1 in `<video>` tag.
 - [libheif](https://github.com/strukturag/libheif) contains a HEIF and AVIF decoder, using libaom for AVIF decoding.
 
 ## Editors
+- [libgd](https://github.com/libgd/libgd/releases/tag/gd-2.3.2) is an open source code library for the dynamic creation of images by programmers, including AVIF.
 - Windows File Explorer can edit the "Date Taken", "Copyright" and a few other metadata fields in AVIF files. (To edit these fields, right-click on the file, and then choose "Properties" and "Details".) This requires the Windows 10 May 2019 Update and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 - Windows File Explorer can rotate AVIF files. (To do this, right-click on the file and choose "Rotate left" or "Rotate right".) This requires the Windows 10 May 2019 Update and the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v).
 
