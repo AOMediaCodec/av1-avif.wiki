@@ -22,3 +22,5 @@ Here are some issues that have been identified in existing AVIF files and how th
 ## Incorrect value for `track_in_movie` flag
 
 ## `ccst` not present for `pict` track
+
+## `auxi` not present for `auxv` track
