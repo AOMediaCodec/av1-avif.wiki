@@ -1,6 +1,8 @@
 # Identified issues in existing AVIF files
 Here are some issues that have been identified in existing AVIF files and how they may be fixed or avoided.
 
+## Incorrect profile brands
+
 ## Missing `ispe`
 
 ## `ispe` comes after transformational properties
