@@ -7,7 +7,7 @@ Here are some issues that have been identified in existing AVIF files and how th
 
 ## `ispe` comes after transformational properties
 
-## Missing `pixi`
+## Missing or incorrect `pixi`
 
 ## Bad `av1C`
 
