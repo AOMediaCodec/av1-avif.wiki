@@ -35,6 +35,9 @@ Requires workable AV1 in `<video>` tag.
 - [Windows Imaging Component (WIC)](https://docs.microsoft.com/en-us/windows/desktop/wic/-wic-about-windows-imaging-codec). This API supports AVIF when the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v) is installed. (Requires the Windows 10 May 2019 Update.) The API is recommended for Windows apps written in C++.
 - [Windows.Graphics.Imaging](https://docs.microsoft.com/en-us/uwp/api/windows.graphics.imaging). This API supports AVIF when the [AV1 Video Extension](https://www.microsoft.com/en-us/p/av1-video-extension-beta/9mvzqvxjbq9v) is installed. (Requires the Windows 10 May 2019 Update.) The API is recommended for Windows apps written in C# or JavaScript and also works with C++. An overview of how to use the API is available [here](https://docs.microsoft.com/en-us/windows/uwp/audio-video-camera/imaging), and there is a [complete sample app](https://github.com/Microsoft/Windows-universal-samples/tree/master/Samples/SimpleImaging) on GitHub.
 
+## Apple platforms programming APIs
+The [Image I/O](https://developer.apple.com/documentation/imageio) framework on Apple platforms has support for decoding AVIF files.
+
 ## See Also
 
 - AVIF support documentation on [Wikipedia](https://en.wikipedia.org/wiki/AVIF#Support).
