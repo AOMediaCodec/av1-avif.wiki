@@ -3,7 +3,7 @@ This page gathers some known implementations supporting AVIF, and provides some 
 # Implementations
 
 ## Reference software
-AOM maintains a reference implementation for producing and reading AVIF files: [libavif](https://github.com/AOMediaCodec/libavif). It is a lightweight library for processing AVIF images, and includes some sample applications. It is based on libaom and can be used for encoding/decoding AVIF images.
+AOM maintains a reference implementation for producing and reading AVIF files: [libavif](https://github.com/AOMediaCodec/libavif). It is a lightweight library for processing AVIF images, and includes some sample applications. It has plugins for a number of commonly used AV1 codec implementations and can be used for encoding/decoding AVIF images.
 
 ## Muxers
 - MP4Box from the [GPAC Project](http://gpac.io) can [create HEIF files](https://gpac.wp.imt.fr/2017/06/09/gpac-support-for-heif/) and in particular AVIF files with Image Items from the Key Frames of an AV1 video stream, with the following command-line: 
