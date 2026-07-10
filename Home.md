@@ -26,7 +26,7 @@ Requires workable AV1 in `<video>` tag.
 - [Nightly VLC](https://nightlies.videolan.org/) is able to display both AVIF and AVIS files.
 - [davif](https://github.com/link-u/davif) is an AVIF decoder, using dav1d directly.
 - [libheif](https://github.com/strukturag/libheif) contains a HEIF and AVIF decoder, using libaom for AVIF decoding.
-- [CrabbyAvif](https://github.com/webmproject/CrabbyAvif) contains an AVIF decoder, using dav1d or Android mediacodec for AVIF decoding. It is written in Rust for memory safety and provides a C API compatible with [libavif](https://github.com/aomediacodec/libavif).
+- [CrabbyAvif](https://github.com/webmproject/CrabbyAvif) contains an AVIF decoder, using dav1d or [Android MediaCodec](https://developer.android.com/reference/android/media/MediaCodec) for AVIF decoding. It is written in Rust for memory safety and provides a C API compatible with [libavif](https://github.com/aomediacodec/libavif).
 
 ## Editors
 - [libgd](https://github.com/libgd/libgd/releases/tag/gd-2.3.2) is an open source code library for the dynamic creation of images by programmers, including AVIF.
