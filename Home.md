@@ -12,6 +12,7 @@ AOM maintains a reference implementation for producing and reading AVIF files: [
 - [go-avif](https://github.com/Kagami/go-avif) is an AVIF encoder for Go using libaom.
 - [cavif](https://github.com/link-u/cavif) is an AVIF encoder, using libaom directly.
 - [libheif](https://github.com/strukturag/libheif) contains a HEIF and AVIF encoder, using libaom or rav1e for AVIF encoding.
+- [CrabbyAvif](https://github.com/webmproject/CrabbyAvif) contains an AVIF encoder, using libaom for AVIF encoding. It is written in Rust for memory safety and provides a C API compatible with [libavif](https://github.com/aomediacodec/libavif).
 
 ## Demuxers / Players
 - Browser support can be verified at [caniuse.com](https://caniuse.com/?search=avif)
@@ -25,6 +26,7 @@ Requires workable AV1 in `<video>` tag.
 - [Nightly VLC](https://nightlies.videolan.org/) is able to display both AVIF and AVIS files.
 - [davif](https://github.com/link-u/davif) is an AVIF decoder, using dav1d directly.
 - [libheif](https://github.com/strukturag/libheif) contains a HEIF and AVIF decoder, using libaom for AVIF decoding.
+- [CrabbyAvif](https://github.com/webmproject/CrabbyAvif) contains an AVIF decoder, using dav1d or Android mediacodec for AVIF decoding. It is written in Rust for memory safety and provides a C API compatible with [libavif](https://github.com/aomediacodec/libavif).
 
 ## Editors
 - [libgd](https://github.com/libgd/libgd/releases/tag/gd-2.3.2) is an open source code library for the dynamic creation of images by programmers, including AVIF.
